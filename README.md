@@ -1,4 +1,4 @@
-# Mihomo Party节点订阅每天更新21.1M/S免费节点订阅链接地址分享  更新时间 2026-11-29 09:56:39
+# Mihomo Party节点订阅每天更新19.9M/S免费节点订阅链接地址分享  更新时间 2026-12-06 10:24:13
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://mihomoparty.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://mihomoparty.github.io/uploads/2026/11/0-20261129.yaml
-- https://mihomoparty.github.io/uploads/2026/11/1-20261129.yaml
-- https://mihomoparty.github.io/uploads/2026/11/2-20261129.yaml
-- https://mihomoparty.github.io/uploads/2026/11/3-20261129.yaml
-- https://mihomoparty.github.io/uploads/2026/11/4-20261129.yaml
+- https://mihomoparty.github.io/uploads/2026/12/0-20261206.yaml
+- https://mihomoparty.github.io/uploads/2026/12/1-20261206.yaml
+- https://mihomoparty.github.io/uploads/2026/12/2-20261206.yaml
+- https://mihomoparty.github.io/uploads/2026/12/3-20261206.yaml
+- https://mihomoparty.github.io/uploads/2026/12/4-20261206.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://mihomoparty.github.io/uploads/2026/11/0-20261129.txt
-- https://mihomoparty.github.io/uploads/2026/11/1-20261129.txt
-- https://mihomoparty.github.io/uploads/2026/11/2-20261129.txt
-- https://mihomoparty.github.io/uploads/2026/11/3-20261129.txt
-- https://mihomoparty.github.io/uploads/2026/11/4-20261129.txt
+- https://mihomoparty.github.io/uploads/2026/12/0-20261206.txt
+- https://mihomoparty.github.io/uploads/2026/12/1-20261206.txt
+- https://mihomoparty.github.io/uploads/2026/12/2-20261206.txt
+- https://mihomoparty.github.io/uploads/2026/12/3-20261206.txt
+- https://mihomoparty.github.io/uploads/2026/12/4-20261206.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://mihomoparty.github.io/uploads/2026/11/20261129.json
+- https://mihomoparty.github.io/uploads/2026/12/20261206.json
 
 ## 更多Clash节点订阅 ：
 
